@@ -240,24 +240,6 @@ Government officers log in to their department portal, view assigned complaints,
 ### 🔴 Admin Module
 Admins get a comprehensive dashboard with key metrics, full complaint management across all departments, officer registration, and analytical reports for governance decisions.
 
----
-
-## 👥 Team
-
-| Member | Role | Contributions |
-|---|---|---|
-| **Shamiha Asmi** | Full Stack | Backend Auth, Citizen & Department Management, Frontend Department Dashboard & Reports |
-| **Niranjana** | Full Stack | Frontend Home, Registration, Login, Citizen Dashboard, Register & Track Complaint |
-| **Dharanika** | Full Stack | Backend Complaint & Admin Management, Dashboard, Frontend Admin Dashboard, Status & Tracking |
-
----
-
-## 📄 License
-
-This project is licensed under the MIT License.
-
----
-
 <div align="center">
   <p><i>"Empowering citizens, enabling transparency, evolving governance."</i></p>
 </div>
